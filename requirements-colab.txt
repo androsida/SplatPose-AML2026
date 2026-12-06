@@ -1,0 +1,12 @@
+matplotlib>=3.9.3
+Pillow>=11
+scikit-learn>=1.6.1
+scipy>=1.14.1
+opencv-python>=4.10.0.84
+wandb>=0.19.0
+easydict==1.11
+einops==0.6.1
+kornia==0.6.12
+yacs==0.1.8
+gdown==4.7.3
+plyfile>=1.1.3
